@@ -2,6 +2,9 @@ The meta-evaluation code requires that the meshes from all compared methods are 
 
 The conversion in our code is done with the `convert_mesh.py` script. Currently this script supports only BFM-based topologies, and it is used to obtain a mesh with 23,470 points --- these points are the intersection of the meshes provided by all BFM-based methods used in our IJCB paper. 
 
+## Formats
+The input mesh must be a .txt file, which contains a matrix of size `Nx3`, where `N` is the number of points in the input mesh. The output is also written as a .txt file.
+
 ## Demo
 
 The code below converts an example BFM mesh in the original BFM topology (i.e., 53,490 points) to our topology with 23,470 points
