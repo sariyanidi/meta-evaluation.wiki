@@ -11,7 +11,7 @@ python convert_mesh.py test_data/test1_53490.txt test_data/test1_23470.txt
 
 The code below converts an example BFM mesh in the commonly used topology of 53,215 points to our topology with 23,470 points
 ```
-python convert_mesh.py test_data/test2_53215.txt test_data/test2_23470.txt
+python convert_mesh.py test_data/test2_53215.txt test_data/test2_23470.txt --srcmesh_type=BFM-53215
 ```
 
 
